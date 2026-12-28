@@ -80,6 +80,14 @@ An e-commerce web application developed with **Python and Django**, using HTML, 
 
 A practice project focused on building web applications with **Python and Django**.
 
+## 📫 Get in Touch
+
+- 📧 Email: [seuemail@email.com](mailto:seuemail@email.com)
+- 💼 LinkedIn: [Guilherme Bueno](https://www.linkedin.com/in/guilherme-bueno-841329115/)
+- 💻 GitHub: [GuiBueno1997](https://github.com/GuiBueno1997)
+
+Feel free to reach out for professional opportunities and collaborations!
+
 ## 🎯 Professional Focus
 
 - Backend and REST API Development
