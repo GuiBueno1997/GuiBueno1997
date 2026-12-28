@@ -1,71 +1,98 @@
+<div align="center">
+
 # Guilherme Bueno
-### Backend Developer | Python | APIs | Databases
 
-## About Me
+### Backend Developer | Python • APIs • Databases
 
-I am a software professional with approximately 9 years of experience working with enterprise ERP systems, particularly in the retail industry.
+Building backend applications and REST APIs, with a professional background in enterprise ERP systems, Oracle databases, and production support.
 
-My professional background includes L2/L3 technical support, Oracle database troubleshooting, SQL and PL/SQL development, production incident analysis, and business-critical application support.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-bueno-841329115/)
+[![GitHub](https://img.shields.io/badge/GitHub-GuiBueno1997-181717?style=flat&logo=github&logoColor=white)](https://github.com/GuiBueno1997)
 
-I am currently expanding my backend development expertise through practical projects using Python, FastAPI, Django, and relational databases.
+</div>
 
-My main areas of focus are Backend Development, RESTful APIs, database integration, authentication, and software quality.
+---
 
-## Technical Skills
+## 👨‍💻 About Me
 
-**Languages:** Python, SQL, PL/SQL, JavaScript
+I am a software professional with approximately **9 years of experience** working with enterprise ERP systems, particularly in the retail industry.
 
-**Backend:** FastAPI, Django, RESTful APIs, SQLAlchemy, Pydantic
+My professional background includes **L2/L3 application support, Oracle database troubleshooting, SQL and PL/SQL, production incident analysis, and business-critical application support**.
 
-**Databases:** PostgreSQL, Oracle Database, SQLite
+I am expanding my backend development experience through practical projects built with **Python, FastAPI, Django, and relational databases**. My current focus is on RESTful API development, authentication, database integration, automated testing, and software quality.
 
-**Authentication & Security:** JWT, OAuth2, Argon2
+## 🧰 Technical Skills
 
-**Testing & Automation:** Pytest, GitHub Actions, automated testing, code coverage
+**Languages**
 
-**Frontend:** HTML5, CSS3, JavaScript
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=flat&logo=oracle&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-**Tools:** Git, GitHub, Postman
+**Backend & APIs**
 
-## Featured Projects
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
 
-### 1. TaskFlow API
-[Repository: python-taskflow-api](https://github.com/GuiBueno1997/python-taskflow-api)
+**Databases**
 
-A full-stack task management application built with Python, FastAPI, PostgreSQL, and JavaScript.
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
-Key features:
-- RESTful API with complete task and subtask CRUD operations.
-- User registration and authentication using JWT.
-- Access and refresh token implementation.
-- Password hashing with Argon2.
+**Security, Testing & Tools**
+
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## 🚀 Featured Projects
+
+### 🔹 [TaskFlow API](https://github.com/GuiBueno1997/python-taskflow-api)
+
+A full-stack task management application developed with **Python, FastAPI, PostgreSQL, SQLAlchemy, and JavaScript**.
+
+- RESTful API with task and subtask CRUD operations.
+- User registration and authentication with JWT access and refresh tokens.
+- Password hashing with Argon2 and protected endpoints.
 - PostgreSQL integration using SQLAlchemy.
-- Automated testing with Pytest.
-- 61 automated tests and 100% application code coverage.
-- Continuous Integration using GitHub Actions.
-- Frontend integration using JavaScript Fetch API.
+- Frontend communication through JavaScript Fetch API.
+- Automated tests with Pytest and continuous integration using GitHub Actions.
 
-### 2. Django E-commerce
-[Repository: django-ecommerce](https://github.com/GuiBueno1997/django-ecommerce)
+<div align="center">
 
-An e-commerce web application developed with Python and Django.
+![Tests](https://img.shields.io/badge/Automated_Tests-61-success?style=flat)
+![Coverage](https://img.shields.io/badge/Code_Coverage-100%25-success?style=flat)
+![CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-Technologies: Python, Django, HTML5, CSS3, SQLite.
+</div>
 
-### 3. Django Blog
-[Repository: django-blog](https://github.com/GuiBueno1997/django-blog)
+### 🔹 [Django E-commerce](https://github.com/GuiBueno1997/django-ecommerce)
 
-A learning project focused on practicing web development with Python and Django.
+An e-commerce web application developed with **Python and Django**, using HTML, CSS, and SQLite. The project is currently under development.
 
-## Professional Interests
+### 🔹 [Django Blog](https://github.com/GuiBueno1997/django-blog)
 
-- Backend Development
-- API Development and Integration
-- Database Development
-- Python and Django Applications
+A practice project focused on building web applications with **Python and Django**.
+
+## 🎯 Professional Focus
+
+- Backend and REST API Development
+- Python, FastAPI, and Django
+- Relational databases and data access
 - Oracle SQL and PL/SQL
+- Application troubleshooting and production support
+- Automated testing and code quality
 
-## Connect With Me
+---
 
-- GitHub: [GuiBueno1997](https://github.com/GuiBueno1997)
-- LinkedIn: [Guilherme Bueno](https://www.linkedin.com/in/guilherme-bueno-841329115/)
+<div align="center">
+
+*Thanks for visiting my profile!*
+
+</div>
