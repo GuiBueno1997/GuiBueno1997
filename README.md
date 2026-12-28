@@ -82,6 +82,7 @@ A practice project focused on building web applications with **Python and Django
 
 ## 🎯 Professional Focus
 
+- Software Engineer
 - Backend and REST API Development
 - Python, FastAPI, and Django
 - Relational databases and data access
